@@ -1,0 +1,6 @@
+site_name: azpdd-ta-abs
+
+markdown_extensions:
+- pymdownx.magiclink
+- pymdownx.snippets:
+    check_paths: true

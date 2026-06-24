@@ -1,0 +1,10 @@
+{
+  "capability" : "azpdd",
+  "java" : "java21",
+  "builderImage": "ci/acm-jenkins-agent-java21",
+  "maven_repo": "azpdd-maven-releases",
+  "maven_snapshot_repo": "azpdd-maven-snapshots",
+  "path_to_pom": ".",
+  "automerge" : "off",
+  "sonar_coverage_exclusions": "**/allianz/**/*"
+}

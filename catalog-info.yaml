@@ -1,0 +1,18 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  namespace: default
+  name: azpdd-ta-abs
+  description: Library contains requests to ABS service, response handlers and validation mechanisms
+  annotations:
+    backstage.io/techdocs-ref: dir:.
+  tags:
+    - java
+    - qa
+    - library
+spec:
+  type: library
+  owner: azt-grl.azpdd-aqa
+  lifecycle: stable
+  dependsOn:
+    - component:default/azpdd-ta-core

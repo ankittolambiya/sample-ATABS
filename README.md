@@ -1,0 +1,1 @@
+Library contains requests to ABS service, response handlers and validation mechanisms
